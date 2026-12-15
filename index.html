@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhereToPark – Datenschutzerklärung</title>
+<style>
+  /* No web fonts: the page loads nothing from other servers (a font from Google Fonts would send
+     every visitor's IP address to Google). */
+  :root {
+    --bg: #ffffff;
+    --bg-tint: #f0f6ff;
+    --text: #111827;
+    --text-sec: #4b5563;
+    --text-muted: #6b7280;
+    --accent: #1565C0;
+    --accent-light: #dbeafe;
+    --border: #e5e7eb;
+    --radius: 8px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f172a;
+      --bg-tint: #1e2d45;
+      --text: #f1f5f9;
+      --text-sec: #94a3b8;
+      --text-muted: #8391a7;
+      --accent: #60a5fa;
+      --accent-light: #1e3a5f;
+      --border: #1e293b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f172a;
+    --bg-tint: #1e2d45;
+    --text: #f1f5f9;
+    --text-sec: #94a3b8;
+    --text-muted: #8391a7;
+    --accent: #60a5fa;
+    --accent-light: #1e3a5f;
+    --border: #1e293b;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .header {
+    background: #1565C0;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .header-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 10px;
+  }
+  .header h1 {
+    font-size: clamp(22px, 5vw, 32px);
+    font-weight: 600;
+    color: #fff;
+    text-wrap: balance;
+    line-height: 1.25;
+  }
+  .header-date {
+    margin-top: 10px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+  }
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+  }
+  .intro {
+    background: var(--bg-tint);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 20px 24px;
+    margin: 40px 0 48px;
+    font-size: 15px;
+    color: var(--text-sec);
+    line-height: 1.7;
+  }
+  .section { margin: 48px 0; }
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 16px;
+    text-wrap: balance;
+    line-height: 1.35;
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 24px 0 8px;
+  }
+  p { color: var(--text-sec); margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+  ul {
+    color: var(--text-sec);
+    padding-left: 20px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .service-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .service-item {
+    background: var(--bg-tint);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .service-name { font-weight: 600; color: var(--text); font-size: 15px; }
+  .service-desc { font-size: 14px; color: var(--text-sec); margin-top: 4px; line-height: 1.6; }
+  .service-desc b { font-weight: 600; color: var(--text); }
+  .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+  a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .contact-box {
+    background: var(--bg-tint);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+  }
+  .contact-box strong { color: var(--text); }
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 13px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+  }
+</style>
+
+<body>
+
+<div class="header">
+  <div class="header-label">WhereToPark</div>
+  <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 15. Dezember 2026</div>
+</div>
+
+<div class="container">
+
+  <div class="intro">
+    WhereToPark zeigt dir das günstigste Parkhaus in Laufweite zu deinem Ziel. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Der Entwickler betreibt keine eigenen Server für die App und erhält von der App keine Daten über dich. Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.<br><br>
+    <em>WhereToPark shows you the cheapest car park within walking distance of your destination. The app has no user accounts, no ads, no tracking and no analytics. The developer runs no servers for the app and receives no data about you from it. Data is sent only to the services listed below, and only when a feature needs it.</em>
+  </div>
+
+  <div class="section">
+    <div class="section-label">1 · Verantwortlicher / Controller</div>
+    <h2>Wer ist verantwortlich?</h2>
+    <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+    <div class="contact-box">
+      <strong>Strommy-Tech</strong><br>
+      <span style="font-size:13px;color:var(--text-muted)">Inhaber: Simon Stromberg</span><br>
+      Rosenweg 9<br>
+      77963 Schwanau<br>
+      Deutschland<br>
+      <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">2 · Standort / Location</div>
+    <h2>Wofür die App deinen Standort nutzt</h2>
+    <p>Mit deiner Erlaubnis (Android-Berechtigung „Standort“, genau oder ungefähr) nutzt die App deinen Standort, solange du sie verwendest. Einen Zugriff im Hintergrund fordert sie nicht an. Der Standort dient dazu, dich auf der Karte anzuzeigen und die Karte auf dich zu zentrieren, wenn du den Standort-Knopf antippst.</p>
+    <p>Deinen Standort speichert die App nicht und sendet ihn nicht an den Entwickler. Er wird auch nicht an die unten genannten Dienste gesendet. Davon ausgenommen ist ein Kartenausschnitt: Bei der Ortssuche gehen die Koordinaten der Kartenmitte als Orientierungshilfe an Photon (siehe Abschnitt 4). Je nachdem, wo die Karte steht, kann das dein Standort sein. Du kannst die Berechtigung jederzeit in den Android-Einstellungen entziehen. Ohne sie kannst du dein Ziel weiterhin selbst eingeben.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">3 · Auf deinem Gerät / On your device</div>
+    <h2>Was nur auf deinem Gerät gespeichert wird</h2>
+    <p>Folgende Daten speichert die App ausschließlich lokal auf deinem Gerät. Sie werden nicht an den Entwickler übertragen:</p>
+    <ul>
+      <li><strong>Einstellungen:</strong> zum Beispiel Parkdauer, Laufweite, Sprache, Hell/Dunkel und der Schalter „Debug-Werkzeuge“</li>
+      <li><strong>Eigene Korrekturen</strong> an Parkhäusern, falls du solche einträgst</li>
+      <li><strong>Ereignisprotokoll</strong> (nur bei eingeschalteten Debug-Werkzeugen): die letzten 200 technischen Ereignisse, etwa Fehlermeldungen und welcher Dienst mit welchem Status geantwortet hat. Es enthält keine Suchbegriffe und keine Koordinaten. Es verlässt das Gerät nur, wenn du es selbst kopierst und weitergibst.</li>
+      <li><strong>Zwischenspeicher der Kartenkacheln</strong>, damit die Karte schneller lädt</li>
+    </ul>
+    <p>Du löschst all das über Android-Einstellungen → Apps → WhereToPark → Speicher → „Daten löschen“ oder indem du die App deinstallierst.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">4 · Drittanbieter / Third-Party Services</div>
+    <h2>Welche externen Dienste genutzt werden</h2>
+    <p>Für ihre Funktionen ruft die App folgende Dienste auf. Bei jedem Abruf erhält der Dienst technisch bedingt deine IP-Adresse. Name, E-Mail-Adresse oder Gerätekennungen sendet die App nicht. Die Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
+    <p>Die Parkhaus-Stammdaten und Tarife sind in der App enthalten und werden beim Suchen nicht abgerufen.</p>
+
+    <ul class="service-list">
+      <li class="service-item">
+        <div class="service-name">Photon (komoot) – Ortssuche und Adressen</div>
+        <div class="service-desc"><b>Übermittelt:</b> der Text, den du in die Zielsuche tippst, und die Koordinaten der aktuellen Kartenmitte als Orientierungshilfe · <b>Zweck:</b> Vorschläge für Orte und Adressen · Anbieter: komoot GmbH · <a href="https://www.komoot.com/privacy" target="_blank" rel="noopener">komoot.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">OSRM-Routenserver (FOSSGIS e.V.) – Fußweg</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten deines Ziels und der Parkhäuser in der Nähe · <b>Zweck:</b> Fußweg und Gehzeit vom Parkhaus zum Ziel · Öffentlicher Server mit der Open-Source-Software OSRM, betrieben vom FOSSGIS e.V.; die Anfragen werden dort in einem Server-Protokoll gespeichert · <a href="https://www.fossgis.de/" target="_blank" rel="noopener">fossgis.de</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">OpenFreeMap – Karte</div>
+        <div class="service-desc"><b>Übermittelt:</b> welche Kartenkacheln geladen werden, also der angezeigte Kartenausschnitt · <b>Zweck:</b> Kartendarstellung · <a href="https://openfreemap.org/" target="_blank" rel="noopener">openfreemap.org</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">OpenStreetMap-Kartenkacheln (OpenStreetMap Foundation) – Ersatzkarte</div>
+        <div class="service-desc"><b>Übermittelt:</b> welche Kartenkacheln geladen werden, also der angezeigte Kartenausschnitt · <b>Zweck:</b> Ersatzkarte, falls OpenFreeMap nicht erreichbar ist · <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Google Maps – nur wenn du es öffnest</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten des Parkhauses – erst wenn du auf „Navigieren“ tippst · <b>Zweck:</b> Navigation zum Parkhaus in Google Maps oder im Browser · Anbieter: Google · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Google Play – Installation und Updates</div>
+        <div class="service-desc"><b>Zweck:</b> Installation und Updates der App über Google Play. Der Entwickler erhält keine Zahlungsdaten. · Anbieter: Google · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></div>
+      </li>
+    </ul>
+    <p>Die Seiten der Betreiber, auf die einzelne Parkhäuser in der App verlinken, öffnest du selbst im Browser. Für diese Seiten gelten deren eigene Datenschutzbestimmungen.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">5 · Feedback / Feedback &amp; Error Reports</div>
+    <h2>Feedback und Fehlerberichte</h2>
+    <p>Die App sendet von sich aus keine Fehlerberichte und keine Absturzdaten. Bei eingeschalteten Debug-Werkzeugen kannst du einen Bericht (App-Version, Gerätemodell, Android-Version, Einstellungen, Zustand der Karte, Anzahl der Abrufe je Dienst) in die Zwischenablage kopieren und selbst weitergeben, zum Beispiel per E-Mail an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Ob und was du sendest, entscheidest du selbst. Der Entwickler nutzt solche E-Mails nur, um dir zu antworten und Fehler zu beheben, und löscht sie, wenn sie dafür nicht mehr gebraucht werden. Das Postfach des Entwicklers wird bei Google (Gmail) geführt.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">6 · Rechtsgrundlagen / Legal Basis</div>
+    <h2>Rechtsgrundlagen</h2>
+    <ul>
+      <li><strong>Speichern auf deinem Gerät</strong> (Abschnitt 3): § 25 Abs. 2 Nr. 2 TDDDG – unbedingt erforderlich, damit die App die von dir gewünschten Funktionen bereitstellen kann.</li>
+      <li><strong>Standort und Abrufe bei den Diensten</strong> (Abschnitte 2 und 4): Art. 6 Abs. 1 lit. b DSGVO – zur Bereitstellung der Funktionen, die du nutzt. Den Standortzugriff erlaubst du über die Android-Berechtigung und kannst ihn jederzeit entziehen.</li>
+      <li><strong>IP-Adresse beim Abruf</strong>: Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse daran, dass die Dienste technisch erreichbar sind.</li>
+      <li><strong>Feedback per E-Mail</strong> (Abschnitt 5): Art. 6 Abs. 1 lit. b und f DSGVO – Beantwortung deiner Anfrage und Verbesserung der App.</li>
+    </ul>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">7 · Speicherdauer / Retention</div>
+    <h2>Wie lange Daten gespeichert werden</h2>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; das Ereignisprotokoll behält nur die letzten 200 Einträge. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">8 · Deine Rechte / Your Rights</div>
+    <h2>Deine Rechte nach der DSGVO</h2>
+    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Wende dich dafür an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Daten auf deinem Gerät kannst du jederzeit selbst löschen (Abschnitt 3). Für Daten bei den Drittanbietern wende dich bitte an diese.</p>
+    <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), etwa bei der Behörde deines Bundeslandes.</p>
+    <p>Eine automatisierte Entscheidungsfindung oder ein Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">9 · Datensicherheit / Security</div>
+    <h2>Datensicherheit</h2>
+    <p>Alle Verbindungen zu den Diensten laufen verschlüsselt über HTTPS. Deine lokal gespeicherten Daten liegen im geschützten Speicherbereich der App, auf den andere Apps nicht zugreifen können. Da der Entwickler für die App keine Server mit Nutzerdaten betreibt, gibt es dort auch keine Nutzerdaten, die abhandenkommen könnten.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">10 · Diese Webseite / This Website</div>
+    <h2>Diese Webseite</h2>
+    <p>Diese Seite wird über GitHub Pages bereitgestellt, einen Dienst von GitHub, Inc. Beim Aufruf verarbeitet GitHub technisch bedingt deine IP-Adresse, unter anderem für die Auslieferung und die Sicherheit der Seite, auch in den USA (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub-Datenschutzerklärung</a>). Die Seite selbst setzt keine Cookies, nutzt kein Tracking und lädt keine Inhalte von anderen Servern.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">11 · Änderungen / Changes</div>
+    <h2>Änderungen dieser Erklärung</h2>
+    <p>Ändert sich die Datenverarbeitung der App, wird diese Erklärung angepasst. Das Datum der letzten Änderung steht oben.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">12 · Kontakt / Contact</div>
+    <h2>Kontakt</h2>
+    <div class="contact-box">
+      <strong>Strommy-Tech</strong><br>
+      <span style="font-size:13px;color:var(--text-muted)">Inhaber: Simon Stromberg</span><br>
+      Rosenweg 9, 77963 Schwanau, Deutschland<br>
+      <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a><br>
+      <span style="font-size:13px;color:var(--text-muted)">WhereToPark · de.strommytech.wheretopark</span>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  WhereToPark · © 2026 Strommy-Tech · <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
+</div>
+
+</body>
+</html>
