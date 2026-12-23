@@ -164,14 +164,14 @@
 <div class="header">
   <div class="header-label">WhereToPark</div>
   <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
-  <div class="header-date">Zuletzt aktualisiert · Last updated: 15. Dezember 2026</div>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 24. Dezember 2026</div>
 </div>
 
 <div class="container">
 
   <div class="intro">
-    WhereToPark zeigt dir das günstigste Parkhaus in Laufweite zu deinem Ziel. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Der Entwickler betreibt keine eigenen Server für die App und erhält von der App keine Daten über dich. Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.<br><br>
-    <em>WhereToPark shows you the cheapest car park within walking distance of your destination. The app has no user accounts, no ads, no tracking and no analytics. The developer runs no servers for the app and receives no data about you from it. Data is sent only to the services listed below, and only when a feature needs it.</em>
+    WhereToPark zeigt dir das günstigste Parkhaus in Laufweite zu deinem Ziel. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Die Parkhausdaten kommen von einem eigenen Server des Entwicklers. Preise und Parkhäuser, die du einträgst, bleiben auf deinem Gerät – es sei denn, du stimmst zu, sie mit allen zu teilen (Abschnitt 5). Andere Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.<br><br>
+    <em>WhereToPark shows you the cheapest car park within walking distance of your destination. The app has no user accounts, no ads, no tracking and no analytics. Car park data comes from the developer's own server. Prices and car parks you enter stay on your device unless you agree to share them with everyone (section 5). Other data is sent only to the services listed below, and only when a feature needs it.</em>
   </div>
 
   <div class="section">
@@ -202,14 +202,16 @@
   <div class="section">
     <div class="section-label">3 · Auf deinem Gerät / On your device</div>
     <h2>Was nur auf deinem Gerät gespeichert wird</h2>
-    <p>Folgende Daten speichert die App ausschließlich lokal auf deinem Gerät. Sie werden nicht an den Entwickler übertragen:</p>
+    <p>Folgende Daten speichert die App lokal auf deinem Gerät. An den Entwickler werden sie nicht übertragen, mit einer Ausnahme: Eigene Preise und Parkhäuser teilt die App, wenn du zugestimmt hast (Abschnitt 5).</p>
     <ul>
-      <li><strong>Einstellungen:</strong> zum Beispiel Parkdauer, Laufweite, Sprache, Hell/Dunkel und der Schalter „Debug-Werkzeuge“</li>
-      <li><strong>Eigene Korrekturen</strong> an Parkhäusern, falls du solche einträgst</li>
+      <li><strong>Einstellungen:</strong> ob du Einträge teilst, ob neue Serverpreise deine eigenen ersetzen, und der Schalter „Debug-Werkzeuge“</li>
+      <li><strong>Eigene Preise und Parkhäuser</strong>, falls du solche einträgst</li>
+      <li><strong>Zufällige Kennung</strong>, nur wenn du dem Teilen zugestimmt hast (Abschnitt 5)</li>
+      <li><strong>Letzter Stand der Parkhausdaten</strong>, damit die App auch ohne Internet funktioniert</li>
       <li><strong>Ereignisprotokoll</strong> (nur bei eingeschalteten Debug-Werkzeugen): die letzten 200 technischen Ereignisse, etwa Fehlermeldungen und welcher Dienst mit welchem Status geantwortet hat. Es enthält keine Suchbegriffe und keine Koordinaten. Es verlässt das Gerät nur, wenn du es selbst kopierst und weitergibst.</li>
       <li><strong>Zwischenspeicher der Kartenkacheln</strong>, damit die Karte schneller lädt</li>
     </ul>
-    <p>Du löschst all das über Android-Einstellungen → Apps → WhereToPark → Speicher → „Daten löschen“ oder indem du die App deinstallierst.</p>
+    <p>Du löschst all das über Android-Einstellungen → Apps → WhereToPark → Speicher → „Daten löschen“ oder indem du die App deinstallierst. Geteilte Einträge auf dem Server löschst du damit nicht. Beantrage ihre Löschung vorher per E-Mail (Abschnitt 5), denn danach kennt die App deine Kennung nicht mehr.</p>
   </div>
 
   <hr class="divider">
@@ -217,8 +219,8 @@
   <div class="section">
     <div class="section-label">4 · Drittanbieter / Third-Party Services</div>
     <h2>Welche externen Dienste genutzt werden</h2>
-    <p>Für ihre Funktionen ruft die App folgende Dienste auf. Bei jedem Abruf erhält der Dienst technisch bedingt deine IP-Adresse. Name, E-Mail-Adresse oder Gerätekennungen sendet die App nicht. Die Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
-    <p>Die Parkhaus-Stammdaten und Tarife sind in der App enthalten und werden beim Suchen nicht abgerufen.</p>
+    <p>Für ihre Funktionen ruft die App folgende Dienste auf. Bei jedem Abruf erhält der Dienst technisch bedingt deine IP-Adresse. Name, E-Mail-Adresse oder Gerätekennungen sendet die App an diese Dienste nicht. Die Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
+    <p>Hinzu kommt der eigene Server des Entwicklers (<strong>api.strommy-tech.de</strong>, Standort Deutschland). Von dort lädt die App beim Start und beim Aktualisieren die Parkhausdaten für ganz Deutschland in einer Datei. Dein Ziel, deine Suche und dein Standort werden dabei nicht übermittelt. Der Server protokolliert keine Zugriffe; deine IP-Adresse verarbeitet er nur, um die Anfrage zu beantworten.</p>
 
     <ul class="service-list">
       <li class="service-item">
@@ -252,7 +254,27 @@
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">5 · Feedback / Feedback &amp; Error Reports</div>
+    <div class="section-label">5 · Einträge teilen / Sharing Entries</div>
+    <h2>Wenn du Preise und Parkhäuser mit allen teilst</h2>
+    <p>Trägst du zum ersten Mal einen Preis oder ein Parkhaus ein, fragt die App, ob andere Nutzer den Eintrag sehen sollen. Ohne deine Zustimmung bleibt alles auf deinem Gerät. Stimmst du zu, überträgt die App an den Server des Entwicklers:</p>
+    <ul>
+      <li>den Preis, den du einträgst, und zu welchem Parkhaus er gehört,</li>
+      <li>bei neuen Parkhäusern den Namen und die Stelle auf der Karte, die du dafür gewählt hast,</li>
+      <li>die Meldung „Preis stimmt nicht“, wenn du sie absendest,</li>
+      <li>eine zufällige Kennung, die die App erst mit deiner Zustimmung erzeugt. Sie enthält nichts über dich oder dein Gerät. Der Server speichert nur ihren Prüfwert (Hash) und erkennt daran, welche Einträge von derselben App stammen.</li>
+    </ul>
+    <p>Das gilt auch für Einträge, die du vor der Zustimmung gemacht hast. Dein Name, deine E-Mail-Adresse, dein Standort und Fotos gehören nicht dazu.</p>
+    <p><strong>Wer sieht das?</strong> Preis, Name und Ort des Parkhauses und der Zeitpunkt des Eintrags werden in der App für alle sichtbar. Wer den Eintrag gemacht hat, wird nicht veröffentlicht. Ob ein Eintrag sofort erscheint, prüft der Server automatisch, etwa ob der Preis plausibel ist und ob ihn weitere Nutzer bestätigen. Der Entwickler kann Einträge freigeben oder ablehnen.</p>
+    <p><strong>Missbrauchsschutz:</strong> Damit niemand mehrere Nutzer vortäuscht oder den Server überlastet, bildet der Server aus deiner IP-Adresse eine verschlüsselte Kennung mit einem Zufallswert, der täglich wechselt und nie gespeichert wird. Die IP-Adresse selbst speichert er nicht. Die Kennung steht höchstens acht Tage beim Eintrag und wird dann entfernt.</p>
+    <p><strong>Teilen beenden:</strong> Mit „Meine Einträge teilen“ in den Einstellungen widerrufst du deine Einwilligung jederzeit. Ab dann überträgt die App nichts mehr. Schon geteilte Einträge bleiben für andere sichtbar, bis du ihre Löschung beantragst. Auch wenn du einen Eintrag in der App löschst, verschwindet er zunächst nur auf deinem Gerät.</p>
+    <p><strong>Löschung beantragen:</strong> Schreib eine E-Mail an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. In den Einstellungen öffnet „Löschung geteilter Einträge beantragen“ eine fertige E-Mail mit deiner Kennung, an der der Entwickler deine Einträge erkennt. Er löscht sie dann unverzüglich, spätestens innerhalb eines Monats, und kostenlos. Nur der Prüfwert der Kennung bleibt gespeichert, damit die App die Einträge nicht erneut hochlädt. Auf Geräten anderer Nutzer verschwinden sie, sobald deren App neue Daten lädt.</p>
+    <p><em>If you agree to share, the app sends the prices and car parks you enter (including earlier ones), your "price is wrong" reports and a random ID to the developer's own server in Germany. Others see the price, the car park and the time, not who entered it. Your name, location and IP address are not stored. You can stop sharing in the settings at any time; nothing more is sent after that. Entries already shared stay visible until you request their deletion by email; the settings open a prepared email containing your ID.</em></p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">6 · Feedback / Feedback &amp; Error Reports</div>
     <h2>Feedback und Fehlerberichte</h2>
     <p>Die App sendet von sich aus keine Fehlerberichte und keine Absturzdaten. Bei eingeschalteten Debug-Werkzeugen kannst du einen Bericht (App-Version, Gerätemodell, Android-Version, Einstellungen, Zustand der Karte, Anzahl der Abrufe je Dienst) in die Zwischenablage kopieren und selbst weitergeben, zum Beispiel per E-Mail an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Ob und was du sendest, entscheidest du selbst. Der Entwickler nutzt solche E-Mails nur, um dir zu antworten und Fehler zu beheben, und löscht sie, wenn sie dafür nicht mehr gebraucht werden. Das Postfach des Entwicklers wird bei Google (Gmail) geführt.</p>
   </div>
@@ -260,30 +282,31 @@
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">6 · Rechtsgrundlagen / Legal Basis</div>
+    <div class="section-label">7 · Rechtsgrundlagen / Legal Basis</div>
     <h2>Rechtsgrundlagen</h2>
     <ul>
       <li><strong>Speichern auf deinem Gerät</strong> (Abschnitt 3): § 25 Abs. 2 Nr. 2 TDDDG – unbedingt erforderlich, damit die App die von dir gewünschten Funktionen bereitstellen kann.</li>
       <li><strong>Standort und Abrufe bei den Diensten</strong> (Abschnitte 2 und 4): Art. 6 Abs. 1 lit. b DSGVO – zur Bereitstellung der Funktionen, die du nutzt. Den Standortzugriff erlaubst du über die Android-Berechtigung und kannst ihn jederzeit entziehen.</li>
-      <li><strong>IP-Adresse beim Abruf</strong>: Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse daran, dass die Dienste technisch erreichbar sind.</li>
-      <li><strong>Feedback per E-Mail</strong> (Abschnitt 5): Art. 6 Abs. 1 lit. b und f DSGVO – Beantwortung deiner Anfrage und Verbesserung der App.</li>
+      <li><strong>Einträge teilen</strong> (Abschnitt 5): Art. 6 Abs. 1 lit. a DSGVO – deine Einwilligung. Sie ist freiwillig, und du kannst sie jederzeit mit Wirkung für die Zukunft widerrufen. Alle anderen Funktionen der App gehen auch ohne sie.</li>
+      <li><strong>IP-Adresse beim Abruf und Missbrauchsschutz</strong>: Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse daran, dass die Dienste technisch erreichbar sind und nicht missbraucht werden.</li>
+      <li><strong>Feedback per E-Mail</strong> (Abschnitt 6): Art. 6 Abs. 1 lit. b und f DSGVO – Beantwortung deiner Anfrage und Verbesserung der App.</li>
     </ul>
   </div>
 
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">7 · Speicherdauer / Retention</div>
+    <div class="section-label">8 · Speicherdauer / Retention</div>
     <h2>Wie lange Daten gespeichert werden</h2>
-    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; das Ereignisprotokoll behält nur die letzten 200 Einträge. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; das Ereignisprotokoll behält nur die letzten 200 Einträge. Geteilte Einträge bleiben auf dem Server, bis du ihre Löschung beantragst. Als Teil der Preisgeschichte hält der Server fest, wann sich der veröffentlichte Preis eines Parkhauses geändert hat, ohne Bezug zu dir oder deiner Kennung. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
   </div>
 
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">8 · Deine Rechte / Your Rights</div>
+    <div class="section-label">9 · Deine Rechte / Your Rights</div>
     <h2>Deine Rechte nach der DSGVO</h2>
-    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Wende dich dafür an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Daten auf deinem Gerät kannst du jederzeit selbst löschen (Abschnitt 3). Für Daten bei den Drittanbietern wende dich bitte an diese.</p>
+    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3 DSGVO). Wende dich dafür an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Daten auf deinem Gerät kannst du jederzeit selbst löschen (Abschnitt 3), geteilte Einträge löscht der Entwickler auf Antrag (Abschnitt 5). Weil der Server nicht weiß, wer du bist, gib dabei bitte die Kennung aus den Einstellungen an. Für Daten bei den Drittanbietern wende dich bitte an diese.</p>
     <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), etwa bei der Behörde deines Bundeslandes.</p>
     <p>Eine automatisierte Entscheidungsfindung oder ein Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
   </div>
@@ -291,15 +314,15 @@
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">9 · Datensicherheit / Security</div>
+    <div class="section-label">10 · Datensicherheit / Security</div>
     <h2>Datensicherheit</h2>
-    <p>Alle Verbindungen zu den Diensten laufen verschlüsselt über HTTPS. Deine lokal gespeicherten Daten liegen im geschützten Speicherbereich der App, auf den andere Apps nicht zugreifen können. Da der Entwickler für die App keine Server mit Nutzerdaten betreibt, gibt es dort auch keine Nutzerdaten, die abhandenkommen könnten.</p>
+    <p>Alle Verbindungen zu den Diensten laufen verschlüsselt über HTTPS. Deine lokal gespeicherten Daten liegen im geschützten Speicherbereich der App, auf den andere Apps nicht zugreifen können. Auf dem Server des Entwicklers liegen von dir nur die Einträge, die du geteilt hast, ohne Namen und ohne IP-Adresse.</p>
   </div>
 
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">10 · Diese Webseite / This Website</div>
+    <div class="section-label">11 · Diese Webseite / This Website</div>
     <h2>Diese Webseite</h2>
     <p>Diese Seite wird über GitHub Pages bereitgestellt, einen Dienst von GitHub, Inc. Beim Aufruf verarbeitet GitHub technisch bedingt deine IP-Adresse, unter anderem für die Auslieferung und die Sicherheit der Seite, auch in den USA (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub-Datenschutzerklärung</a>). Die Seite selbst setzt keine Cookies, nutzt kein Tracking und lädt keine Inhalte von anderen Servern.</p>
   </div>
@@ -307,7 +330,7 @@
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">11 · Änderungen / Changes</div>
+    <div class="section-label">12 · Änderungen / Changes</div>
     <h2>Änderungen dieser Erklärung</h2>
     <p>Ändert sich die Datenverarbeitung der App, wird diese Erklärung angepasst. Das Datum der letzten Änderung steht oben.</p>
   </div>
@@ -315,7 +338,7 @@
   <hr class="divider">
 
   <div class="section">
-    <div class="section-label">12 · Kontakt / Contact</div>
+    <div class="section-label">13 · Kontakt / Contact</div>
     <h2>Kontakt</h2>
     <div class="contact-box">
       <strong>Strommy-Tech</strong><br>
