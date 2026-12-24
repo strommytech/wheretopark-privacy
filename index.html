@@ -220,7 +220,9 @@
     <div class="section-label">4 · Drittanbieter / Third-Party Services</div>
     <h2>Welche externen Dienste genutzt werden</h2>
     <p>Für ihre Funktionen ruft die App folgende Dienste auf. Bei jedem Abruf erhält der Dienst technisch bedingt deine IP-Adresse. Name, E-Mail-Adresse oder Gerätekennungen sendet die App an diese Dienste nicht. Die Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
-    <p>Hinzu kommt der eigene Server des Entwicklers (<strong>api.strommy-tech.de</strong>, Standort Deutschland). Von dort lädt die App beim Start und beim Aktualisieren die Parkhausdaten für ganz Deutschland in einer Datei. Dein Ziel, deine Suche und dein Standort werden dabei nicht übermittelt. Der Server protokolliert keine Zugriffe; deine IP-Adresse verarbeitet er nur, um die Anfrage zu beantworten.</p>
+    <p>Hinzu kommt der eigene Server des Entwicklers (<strong>api.strommy-tech.de</strong>, Standort Deutschland). Von dort lädt die App beim Start und beim Aktualisieren die Parkhausdaten für ganz Deutschland in einer Datei. Dein Ziel, deine Suche und dein Standort werden dabei nicht übermittelt. Deine IP-Adresse verarbeitet er, um die Anfrage zu beantworten.</p>
+    <p><strong>Anfragestatistik:</strong> Um die Auslastung einzuschätzen und den Server rechtzeitig auszubauen, zählt er die Anfragen: Zeitpunkt, App, Art der Anfrage (Parkdaten oder Nutzereintrag), Dauer, Datenmenge, Ergebnis und das Land, aus dem gefragt wird. Das Land bestimmt der Server selbst aus der IP-Adresse; die IP-Adresse speichert er dabei nicht. Auch deine Kennung und der Inhalt von Einträgen gehören nicht zur Statistik. Sie liegt auf eigenen Geräten des Entwicklers in Deutschland.</p>
+    <p><em>To plan capacity, the developer's server counts requests: time, app, type of request, duration, amount of data, result and country. It derives the country from the IP address itself and does not store the IP address for this. Individual records are deleted after about 14 days, totals after 13 months.</em></p>
 
     <ul class="service-list">
       <li class="service-item">
@@ -288,6 +290,7 @@
       <li><strong>Standort und Abrufe bei den Diensten</strong> (Abschnitte 2 und 4): Art. 6 Abs. 1 lit. b DSGVO – zur Bereitstellung der Funktionen, die du nutzt. Den Standortzugriff erlaubst du über die Android-Berechtigung und kannst ihn jederzeit entziehen.</li>
       <li><strong>Einträge teilen</strong> (Abschnitt 5): Art. 6 Abs. 1 lit. a DSGVO – deine Einwilligung. Sie ist freiwillig, und du kannst sie jederzeit mit Wirkung für die Zukunft widerrufen. Alle anderen Funktionen der App gehen auch ohne sie.</li>
       <li><strong>IP-Adresse beim Abruf und Missbrauchsschutz</strong>: Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse daran, dass die Dienste technisch erreichbar sind und nicht missbraucht werden.</li>
+      <li><strong>Anfragestatistik des Servers</strong> (Abschnitt 4): Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse an einem zuverlässigen Betrieb. Du kannst widersprechen (Abschnitt 9).</li>
       <li><strong>Feedback per E-Mail</strong> (Abschnitt 6): Art. 6 Abs. 1 lit. b und f DSGVO – Beantwortung deiner Anfrage und Verbesserung der App.</li>
     </ul>
   </div>
@@ -297,7 +300,7 @@
   <div class="section">
     <div class="section-label">8 · Speicherdauer / Retention</div>
     <h2>Wie lange Daten gespeichert werden</h2>
-    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; das Ereignisprotokoll behält nur die letzten 200 Einträge. Geteilte Einträge bleiben gespeichert, solange sie für die App gebraucht werden oder bis du dein Recht auf Löschung ausübst (Abschnitt 9). Als Teil der Preisgeschichte hält der Server fest, wann sich der veröffentlichte Preis eines Parkhauses geändert hat, ohne Bezug zu dir oder deiner Kennung. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; das Ereignisprotokoll behält nur die letzten 200 Einträge. Geteilte Einträge bleiben gespeichert, solange sie für die App gebraucht werden oder bis du dein Recht auf Löschung ausübst (Abschnitt 9). Als Teil der Preisgeschichte hält der Server fest, wann sich der veröffentlichte Preis eines Parkhauses geändert hat, ohne Bezug zu dir oder deiner Kennung. In der Anfragestatistik werden einzelne Einträge nach etwa 14 Tagen gelöscht, zusammengefasste Summen nach 13 Monaten. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
   </div>
 
   <hr class="divider">
